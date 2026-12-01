@@ -108,6 +108,96 @@
       <DependentUpon>Form1.vb</DependentUpon>
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmAddCustomer.Designer.vb">
+      <DependentUpon>frmAddCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddCustomerFlight.Designer.vb">
+      <DependentUpon>frmAddCustomerFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddCustomerFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantMenu.Designer.vb">
+      <DependentUpon>frmAttendantMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAttendantSelect.Designer.vb">
+      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAttendantSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerMenu.Designer.vb">
+      <DependentUpon>frmCustomerMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCustomerSelect.Designer.vb">
+      <DependentUpon>frmCustomerSelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmCustomerSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotMenu.Designer.vb">
+      <DependentUpon>frmPilotMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotMenu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPilotSelect.Designer.vb">
+      <DependentUpon>frmPilotSelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPilotSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShowAttendantFlights.Designer.vb">
+      <DependentUpon>frmShowAttendantFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmShowAttendantFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShowCustomerFlights.Designer.vb">
+      <DependentUpon>frmShowCustomerFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmShowCustomerFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShowPilotFlights.Designer.vb">
+      <DependentUpon>frmShowPilotFlights.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmShowPilotFlights.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStatistics.Designer.vb">
+      <DependentUpon>frmStatistics.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmStatistics.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUpdateAttendants.Designer.vb">
+      <DependentUpon>frmUpdateAttendants.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmUpdateAttendants.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUpdateCustomer.Designer.vb">
+      <DependentUpon>frmUpdateCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmUpdateCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUpdatePilots.Designer.vb">
+      <DependentUpon>frmUpdatePilots.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmUpdatePilots.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
       <AutoGen>True</AutoGen>

@@ -101,11 +101,10 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Form1.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="Form1.Designer.vb">
       <DependentUpon>Form1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmAddCustomer.Designer.vb">
@@ -224,17 +223,44 @@
     <EmbeddedResource Include="frmAddCustomerFlight.resx">
       <DependentUpon>frmAddCustomerFlight.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantMenu.resx">
+      <DependentUpon>frmAttendantMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAttendantSelect.resx">
+      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerMenu.resx">
       <DependentUpon>frmCustomerMenu.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerSelect.resx">
       <DependentUpon>frmCustomerSelect.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotMenu.resx">
+      <DependentUpon>frmPilotMenu.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPilotSelect.resx">
+      <DependentUpon>frmPilotSelect.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShowAttendantFlights.resx">
+      <DependentUpon>frmShowAttendantFlights.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmShowCustomerFlights.resx">
       <DependentUpon>frmShowCustomerFlights.vb</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmShowPilotFlights.resx">
+      <DependentUpon>frmShowPilotFlights.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStatistics.resx">
+      <DependentUpon>frmStatistics.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUpdateAttendants.resx">
+      <DependentUpon>frmUpdateAttendants.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmUpdateCustomer.resx">
       <DependentUpon>frmUpdateCustomer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUpdatePilots.resx">
+      <DependentUpon>frmUpdatePilots.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="My Project\Resources.resx">
       <Generator>VbMyResourcesResXFileCodeGenerator</Generator>

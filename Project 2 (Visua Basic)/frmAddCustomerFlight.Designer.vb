@@ -23,8 +23,8 @@ Partial Class frmAddCustomerFlight
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.Label1 = New System.Windows.Forms.Label()
-        Me.ComboBox1 = New System.Windows.Forms.ComboBox()
-        Me.TextBox1 = New System.Windows.Forms.TextBox()
+        Me.cboFlights = New System.Windows.Forms.ComboBox()
+        Me.txtSeat = New System.Windows.Forms.TextBox()
         Me.Label2 = New System.Windows.Forms.Label()
         Me.btnSubmit = New System.Windows.Forms.Button()
         Me.btnExit = New System.Windows.Forms.Button()
@@ -39,21 +39,21 @@ Partial Class frmAddCustomerFlight
         Me.Label1.TabIndex = 0
         Me.Label1.Text = "Flights:"
         '
-        'ComboBox1
+        'cboFlights
         '
-        Me.ComboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.ComboBox1.FormattingEnabled = True
-        Me.ComboBox1.Location = New System.Drawing.Point(188, 101)
-        Me.ComboBox1.Name = "ComboBox1"
-        Me.ComboBox1.Size = New System.Drawing.Size(366, 24)
-        Me.ComboBox1.TabIndex = 1
+        Me.cboFlights.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.cboFlights.FormattingEnabled = True
+        Me.cboFlights.Location = New System.Drawing.Point(188, 101)
+        Me.cboFlights.Name = "cboFlights"
+        Me.cboFlights.Size = New System.Drawing.Size(366, 24)
+        Me.cboFlights.TabIndex = 1
         '
-        'TextBox1
+        'txtSeat
         '
-        Me.TextBox1.Location = New System.Drawing.Point(188, 156)
-        Me.TextBox1.Name = "TextBox1"
-        Me.TextBox1.Size = New System.Drawing.Size(197, 22)
-        Me.TextBox1.TabIndex = 2
+        Me.txtSeat.Location = New System.Drawing.Point(188, 156)
+        Me.txtSeat.Name = "txtSeat"
+        Me.txtSeat.Size = New System.Drawing.Size(197, 22)
+        Me.txtSeat.TabIndex = 2
         '
         'Label2
         '
@@ -90,8 +90,8 @@ Partial Class frmAddCustomerFlight
         Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.btnSubmit)
         Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.TextBox1)
-        Me.Controls.Add(Me.ComboBox1)
+        Me.Controls.Add(Me.txtSeat)
+        Me.Controls.Add(Me.cboFlights)
         Me.Controls.Add(Me.Label1)
         Me.Name = "frmAddCustomerFlight"
         Me.Text = "frmAddCustomerFlight"
@@ -101,8 +101,8 @@ Partial Class frmAddCustomerFlight
     End Sub
 
     Friend WithEvents Label1 As Label
-    Friend WithEvents ComboBox1 As ComboBox
-    Friend WithEvents TextBox1 As TextBox
+    Friend WithEvents cboFlights As ComboBox
+    Friend WithEvents txtSeat As TextBox
     Friend WithEvents Label2 As Label
     Friend WithEvents btnSubmit As Button
     Friend WithEvents btnExit As Button

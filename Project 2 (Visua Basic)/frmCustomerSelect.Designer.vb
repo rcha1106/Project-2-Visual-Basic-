@@ -26,7 +26,7 @@ Partial Class frmCustomerSelect
         Me.Label1 = New System.Windows.Forms.Label()
         Me.btnSubmit = New System.Windows.Forms.Button()
         Me.btnExit = New System.Windows.Forms.Button()
-        Me.btnNewCustomer = New System.Windows.Forms.Button()
+        Me.btnAddCustomer = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
         'cboCustomers
@@ -67,21 +67,21 @@ Partial Class frmCustomerSelect
         Me.btnExit.Text = "Exit"
         Me.btnExit.UseVisualStyleBackColor = True
         '
-        'btnNewCustomer
+        'btnAddCustomer
         '
-        Me.btnNewCustomer.Location = New System.Drawing.Point(325, 100)
-        Me.btnNewCustomer.Name = "btnNewCustomer"
-        Me.btnNewCustomer.Size = New System.Drawing.Size(115, 47)
-        Me.btnNewCustomer.TabIndex = 4
-        Me.btnNewCustomer.Text = "New Customer"
-        Me.btnNewCustomer.UseVisualStyleBackColor = True
+        Me.btnAddCustomer.Location = New System.Drawing.Point(325, 100)
+        Me.btnAddCustomer.Name = "btnAddCustomer"
+        Me.btnAddCustomer.Size = New System.Drawing.Size(115, 47)
+        Me.btnAddCustomer.TabIndex = 4
+        Me.btnAddCustomer.Text = "New Customer"
+        Me.btnAddCustomer.UseVisualStyleBackColor = True
         '
         'frmCustomerSelect
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
-        Me.Controls.Add(Me.btnNewCustomer)
+        Me.Controls.Add(Me.btnAddCustomer)
         Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.btnSubmit)
         Me.Controls.Add(Me.Label1)
@@ -97,5 +97,5 @@ Partial Class frmCustomerSelect
     Friend WithEvents Label1 As Label
     Friend WithEvents btnSubmit As Button
     Friend WithEvents btnExit As Button
-    Friend WithEvents btnNewCustomer As Button
+    Friend WithEvents btnAddCustomer As Button
 End Class

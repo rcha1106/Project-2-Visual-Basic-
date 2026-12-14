@@ -11,16 +11,16 @@ Public Class frmUpdatePilots
 
     Private Sub frmUpdatePilots_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            Dim daRoles As New SQLiteDataAdapter("SELECT intPilotRoleID, strPilotRole FROM TPilotRoles", conDatabase)
+            Dim daRoles As New SQLiteDataAdapter("SELECT intPilotRoleID, strPilotRole FROM TPilotRoles", conn)
             Dim dtRoles As New DataTable
-            conDatabase.Open()
+            
             daRoles.Fill(dtRoles)
 
             cboPilotRole.ValueMember = "intPilotRoleID"
             cboPilotRole.DisplayMember = "strPilotRole"
             cboPilotRole.DataSource = dtRoles
 
-            Dim cmd As New SQLiteCommand("SELECT * FROM TPilots WHERE intPilotID = " & intPilotID, conDatabase)
+            Dim cmd As New SQLiteCommand("SELECT * FROM TPilots WHERE intPilotID = " & intPilotID, conn)
             Dim dr As SQLiteDataReader = cmd.ExecuteReader()
             If dr.Read() Then
                 txtFirstName.Text = dr("strFirstName").ToString()
@@ -32,10 +32,10 @@ Public Class frmUpdatePilots
                 cboPilotRole.SelectedValue = dr("intPilotRoleID")
             End If
             dr.Close()
-            conDatabase.Close()
+            
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 
@@ -47,14 +47,14 @@ Public Class frmUpdatePilots
 
         Try
             Dim strUpdate As String = "UPDATE TPilots SET strFirstName = '" & txtFirstName.Text & "', strLastName = '" & txtLastName.Text & "', strEmployeeID = '" & txtEmployeeID.Text & "', dtmDateOfHire = '" & txtDateOfHire.Text & "', dtmDateOfTermination = '" & txtDateOfTermination.Text & "', dtmDateOfLicense = '" & txtDateOfLicense.Text & "', intPilotRoleID = " & cboPilotRole.SelectedValue & " WHERE intPilotID = " & intPilotID
-            Dim cmd As New SQLiteCommand(strUpdate, conDatabase)
-            conDatabase.Open()
+            Dim cmd As New SQLiteCommand(strUpdate, conn)
+            
             cmd.ExecuteNonQuery()
-            conDatabase.Close()
+            
             MessageBox.Show("Pilot updated!")
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

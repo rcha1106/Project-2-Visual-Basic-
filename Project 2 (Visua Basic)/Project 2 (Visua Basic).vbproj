@@ -239,7 +239,7 @@
     <Compile Include="frmUpdatePilots.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="modDatabaseUtilities.vb" />
+    <Compile Include="modShared.vb" />
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
       <AutoGen>True</AutoGen>

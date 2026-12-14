@@ -5,18 +5,18 @@ Public Class frmAttendantSelect
 
     Private Sub frmAttendantSelect_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            Dim da As New SQLiteDataAdapter("SELECT intAttendantID, strFirstName || ' ' || strLastName AS FullName FROM TAttendants", conDatabase)
+            Dim da As New SQLiteDataAdapter("SELECT intAttendantID, strFirstName || ' ' || strLastName AS FullName FROM TAttendants", conn)
             Dim dt As New DataTable
-            conDatabase.Open()
+            
             da.Fill(dt)
-            conDatabase.Close()
+            
 
             cboAttendants.ValueMember = "intAttendantID"
             cboAttendants.DisplayMember = "FullName"
             cboAttendants.DataSource = dt
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

@@ -11,16 +11,16 @@ Public Class frmUpdateCustomer
 
     Private Sub frmUpdateCustomer_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            Dim daStates As New SQLiteDataAdapter("SELECT intStateID, strState FROM TStates", conDatabase)
+            Dim daStates As New SQLiteDataAdapter("SELECT intStateID, strState FROM TStates", conn)
             Dim dtStates As New DataTable
-            conDatabase.Open()
+            
             daStates.Fill(dtStates)
 
             cboState.ValueMember = "intStateID"
             cboState.DisplayMember = "strState"
             cboState.DataSource = dtStates
 
-            Dim cmd As New SQLiteCommand("SELECT * FROM TPassengers WHERE intPassengerID = " & intPassengerID, conDatabase)
+            Dim cmd As New SQLiteCommand("SELECT * FROM TPassengers WHERE intPassengerID = " & intPassengerID, conn)
             Dim dr As SQLiteDataReader = cmd.ExecuteReader()
             If dr.Read() Then
                 txtFirstName.Text = dr("strFirstName").ToString()
@@ -33,10 +33,10 @@ Public Class frmUpdateCustomer
                 txtEmail.Text = dr("strEmail").ToString()
             End If
             dr.Close()
-            conDatabase.Close()
+            
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 
@@ -48,14 +48,14 @@ Public Class frmUpdateCustomer
 
         Try
             Dim strUpdate As String = "UPDATE TPassengers SET strFirstName = '" & txtFirstName.Text & "', strLastName = '" & txtLastName.Text & "', strAddress = '" & txtAddress.Text & "', strCity = '" & txtCity.Text & "', intStateID = " & cboState.SelectedValue & ", strZip = '" & txtZip.Text & "', strPhoneNumber = '" & txtPhoneNumber.Text & "', strEmail = '" & txtEmail.Text & "' WHERE intPassengerID = " & intPassengerID
-            Dim cmd As New SQLiteCommand(strUpdate, conDatabase)
-            conDatabase.Open()
+            Dim cmd As New SQLiteCommand(strUpdate, conn)
+            
             cmd.ExecuteNonQuery()
-            conDatabase.Close()
+            
             MessageBox.Show("Customer updated!")
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

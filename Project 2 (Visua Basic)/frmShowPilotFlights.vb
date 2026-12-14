@@ -11,9 +11,9 @@ Public Class frmShowPilotFlights
 
     Private Sub frmShowPilotFlights_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            conDatabase.Open()
+            
             Dim strSelect As String = "SELECT TFlights.strFlightNumber, TFlights.dtmFlightDate, TFlights.dtmTimeOfDeparture, TFlights.dtmTimeOfLanding, TFlights.intMilesFlown FROM TFlights INNER JOIN TPilotFlights ON TFlights.intFlightID = TPilotFlights.intFlightID WHERE TPilotFlights.intPilotID = " & intPilotID
-            Dim dr As SQLiteDataReader = New SQLiteCommand(strSelect, conDatabase).ExecuteReader()
+            Dim dr As SQLiteDataReader = New SQLiteCommand(strSelect, conn).ExecuteReader()
 
             lstFlights.Items.Clear()
             lstFlights.Items.Add("Flight #" & vbTab & "Date" & vbTab & vbTab & "Departure" & vbTab & "Landing" & vbTab & vbTab & "Miles")
@@ -22,12 +22,12 @@ Public Class frmShowPilotFlights
             End While
             dr.Close()
 
-            Dim objMiles As Object = New SQLiteCommand("SELECT SUM(TFlights.intMilesFlown) FROM TFlights INNER JOIN TPilotFlights ON TFlights.intFlightID = TPilotFlights.intFlightID WHERE TPilotFlights.intPilotID = " & intPilotID, conDatabase).ExecuteScalar()
+            Dim objMiles As Object = New SQLiteCommand("SELECT SUM(TFlights.intMilesFlown) FROM TFlights INNER JOIN TPilotFlights ON TFlights.intFlightID = TPilotFlights.intFlightID WHERE TPilotFlights.intPilotID = " & intPilotID, conn).ExecuteScalar()
             lblTotalMiles.Text = If(IsDBNull(objMiles) OrElse objMiles Is Nothing, "0", objMiles.ToString())
-            conDatabase.Close()
+            
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

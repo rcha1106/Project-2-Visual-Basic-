@@ -6,18 +6,18 @@ Public Class frmPilotSelect
     Private Sub frmPilotSelect_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
             Dim strSelect As String = "SELECT intPilotID, strFirstName || ' ' || strLastName AS FullName FROM TPilots"
-            Dim da As New SQLiteDataAdapter(strSelect, conDatabase)
+            Dim da As New SQLiteDataAdapter(strSelect, conn)
             Dim dt As New DataTable
-            conDatabase.Open()
+            
             da.Fill(dt)
-            conDatabase.Close()
+            
 
             cboPilots.ValueMember = "intPilotID"
             cboPilots.DisplayMember = "FullName"
             cboPilots.DataSource = dt
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

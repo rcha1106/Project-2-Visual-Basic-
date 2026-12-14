@@ -10,18 +10,18 @@ Public Class frmCustomerSelect
     Private Sub LoadCustomers()
         Try
             Dim strSelect As String = "SELECT intPassengerID, strFirstName || ' ' || strLastName AS FullName FROM TPassengers"
-            Dim da As New SQLiteDataAdapter(strSelect, conDatabase)
+            Dim da As New SQLiteDataAdapter(strSelect, conn)
             Dim dt As New DataTable
-            conDatabase.Open()
+            
             da.Fill(dt)
-            conDatabase.Close()
+            
 
             cboCustomers.ValueMember = "intPassengerID"
             cboCustomers.DisplayMember = "FullName"
             cboCustomers.DataSource = dt
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

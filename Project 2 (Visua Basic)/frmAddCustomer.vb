@@ -5,18 +5,18 @@ Public Class frmAddCustomer
 
     Private Sub frmAddCustomer_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            Dim daStates As New SQLiteDataAdapter("SELECT intStateID, strState FROM TStates", conDatabase)
+            Dim daStates As New SQLiteDataAdapter("SELECT intStateID, strState FROM TStates", conn)
             Dim dtStates As New DataTable
-            conDatabase.Open()
+            
             daStates.Fill(dtStates)
-            conDatabase.Close()
+            
 
             cboState.ValueMember = "intStateID"
             cboState.DisplayMember = "strState"
             cboState.DataSource = dtStates
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 
@@ -27,18 +27,18 @@ Public Class frmAddCustomer
         End If
 
         Try
-            conDatabase.Open()
-            Dim objMax As Object = New SQLiteCommand("SELECT MAX(intPassengerID) FROM TPassengers", conDatabase).ExecuteScalar()
+            
+            Dim objMax As Object = New SQLiteCommand("SELECT MAX(intPassengerID) FROM TPassengers", conn).ExecuteScalar()
             Dim intNextID As Integer = If(IsDBNull(objMax) OrElse objMax Is Nothing, 1, CInt(objMax) + 1)
 
             Dim strInsert As String = "INSERT INTO TPassengers (intPassengerID, strFirstName, strLastName, strAddress, strCity, intStateID, strZip, strPhoneNumber, strEmail) VALUES (" & intNextID & ", '" & txtFirstName.Text & "', '" & txtLastName.Text & "', '" & txtAddress.Text & "', '" & txtCity.Text & "', " & cboState.SelectedValue & ", '" & txtZip.Text & "', '" & txtPhoneNumber.Text & "', '" & txtEmail.Text & "')"
-            Dim cmd As New SQLiteCommand(strInsert, conDatabase)
+            Dim cmd As New SQLiteCommand(strInsert, conn)
             cmd.ExecuteNonQuery()
-            conDatabase.Close()
+            
             MessageBox.Show("Customer added!")
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

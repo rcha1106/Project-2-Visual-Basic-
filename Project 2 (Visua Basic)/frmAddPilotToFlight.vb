@@ -3,26 +3,26 @@
 Public Class frmAddPilotToFlight
     Private Sub frmAddPilotToFlight_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            conDatabase.Open()
+            
 
-            Dim daPilots As New SQLiteDataAdapter("SELECT intPilotID, strFirstName || ' ' || strLastName AS FullName FROM TPilots", conDatabase)
+            Dim daPilots As New SQLiteDataAdapter("SELECT intPilotID, strFirstName || ' ' || strLastName AS FullName FROM TPilots", conn)
             Dim dtPilots As New DataTable
             daPilots.Fill(dtPilots)
             cboPilots.ValueMember = "intPilotID"
             cboPilots.DisplayMember = "FullName"
             cboPilots.DataSource = dtPilots
 
-            Dim daFlights As New SQLiteDataAdapter("SELECT intFlightID, strFlightNumber || ' - ' || dtmFlightDate AS FlightInfo FROM TFlights", conDatabase)
+            Dim daFlights As New SQLiteDataAdapter("SELECT intFlightID, strFlightNumber || ' - ' || dtmFlightDate AS FlightInfo FROM TFlights", conn)
             Dim dtFlights As New DataTable
             daFlights.Fill(dtFlights)
             cboFlights.ValueMember = "intFlightID"
             cboFlights.DisplayMember = "FlightInfo"
             cboFlights.DataSource = dtFlights
 
-            conDatabase.Close()
+            
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 
@@ -33,19 +33,19 @@ Public Class frmAddPilotToFlight
         End If
 
         Try
-            conDatabase.Open()
-            Dim objMax As Object = New SQLiteCommand("SELECT MAX(intPilotFlightID) FROM TPilotFlights", conDatabase).ExecuteScalar()
+            
+            Dim objMax As Object = New SQLiteCommand("SELECT MAX(intPilotFlightID) FROM TPilotFlights", conn).ExecuteScalar()
             Dim intNextID As Integer = If(IsDBNull(objMax) OrElse objMax Is Nothing, 1, CInt(objMax) + 1)
 
             Dim strInsert As String = "INSERT INTO TPilotFlights (intPilotFlightID, intPilotID, intFlightID) VALUES (" & intNextID & ", " & cboPilots.SelectedValue & ", " & cboFlights.SelectedValue & ")"
-            Dim cmd As New SQLiteCommand(strInsert, conDatabase)
+            Dim cmd As New SQLiteCommand(strInsert, conn)
             cmd.ExecuteNonQuery()
-            conDatabase.Close()
+            
             MessageBox.Show("Pilot assigned to flight!")
             Me.Close()
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

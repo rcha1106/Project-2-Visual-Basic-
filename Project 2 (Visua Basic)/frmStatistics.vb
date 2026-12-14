@@ -5,22 +5,22 @@ Public Class frmStatistics
 
     Private Sub frmStatistics_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            conDatabase.Open()
+            
 
-            Dim objCust As Object = New SQLiteCommand("SELECT COUNT(*) FROM TPassengers", conDatabase).ExecuteScalar()
+            Dim objCust As Object = New SQLiteCommand("SELECT COUNT(*) FROM TPassengers", conn).ExecuteScalar()
             lblTotalCustomers.Text = If(IsDBNull(objCust), "0", objCust.ToString())
 
-            Dim objFlights As Object = New SQLiteCommand("SELECT COUNT(*) FROM TFlightPassengers", conDatabase).ExecuteScalar()
+            Dim objFlights As Object = New SQLiteCommand("SELECT COUNT(*) FROM TFlightPassengers", conn).ExecuteScalar()
             lblTotalFlights.Text = If(IsDBNull(objFlights), "0", objFlights.ToString())
 
-            Dim objAvg As Object = New SQLiteCommand("SELECT AVG(TFlights.intMilesFlown) FROM TFlights INNER JOIN TFlightPassengers ON TFlights.intFlightID = TFlightPassengers.intFlightID", conDatabase).ExecuteScalar()
+            Dim objAvg As Object = New SQLiteCommand("SELECT AVG(TFlights.intMilesFlown) FROM TFlights INNER JOIN TFlightPassengers ON TFlights.intFlightID = TFlightPassengers.intFlightID", conn).ExecuteScalar()
             lblAvgMiles.Text = If(IsDBNull(objAvg) OrElse objAvg Is Nothing, "0", Math.Round(CDbl(objAvg), 2).ToString())
 
             Dim strPilots As String = "SELECT TPilots.strFirstName, TPilots.strLastName, SUM(TFlights.intMilesFlown) AS TotalMiles " &
                                       "FROM TPilots LEFT JOIN TPilotFlights ON TPilots.intPilotID = TPilotFlights.intPilotID " &
                                       "LEFT JOIN TFlights ON TPilotFlights.intFlightID = TFlights.intFlightID " &
                                       "GROUP BY TPilots.intPilotID, TPilots.strFirstName, TPilots.strLastName"
-            Dim drPilots As SQLiteDataReader = New SQLiteCommand(strPilots, conDatabase).ExecuteReader()
+            Dim drPilots As SQLiteDataReader = New SQLiteCommand(strPilots, conn).ExecuteReader()
             lstPilots.Items.Clear()
             While drPilots.Read()
                 Dim intMiles As Integer = If(drPilots.IsDBNull(2), 0, drPilots.GetInt32(2))
@@ -32,7 +32,7 @@ Public Class frmStatistics
                                    "FROM TAttendants LEFT JOIN TAttendantFlights ON TAttendants.intAttendantID = TAttendantFlights.intAttendantID " &
                                    "LEFT JOIN TFlights ON TAttendantFlights.intFlightID = TFlights.intFlightID " &
                                    "GROUP BY TAttendants.intAttendantID, TAttendants.strFirstName, TAttendants.strLastName"
-            Dim drAtt As SQLiteDataReader = New SQLiteCommand(strAtt, conDatabase).ExecuteReader()
+            Dim drAtt As SQLiteDataReader = New SQLiteCommand(strAtt, conn).ExecuteReader()
             lstAttendants.Items.Clear()
             While drAtt.Read()
                 Dim intMiles As Integer = If(drAtt.IsDBNull(2), 0, drAtt.GetInt32(2))
@@ -40,10 +40,10 @@ Public Class frmStatistics
             End While
             drAtt.Close()
 
-            conDatabase.Close()
+            
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

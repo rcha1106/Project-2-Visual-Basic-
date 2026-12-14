@@ -11,8 +11,8 @@ Public Class frmUpdateAttendants
 
     Private Sub frmUpdateAttendants_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
-            conDatabase.Open()
-            Dim dr As SQLiteDataReader = New SQLiteCommand("SELECT * FROM TAttendants WHERE intAttendantID = " & intAttendantID, conDatabase).ExecuteReader()
+            
+            Dim dr As SQLiteDataReader = New SQLiteCommand("SELECT * FROM TAttendants WHERE intAttendantID = " & intAttendantID, conn).ExecuteReader()
             If dr.Read() Then
                 txtFirstName.Text = dr("strFirstName").ToString()
                 txtLastName.Text = dr("strLastName").ToString()
@@ -21,10 +21,10 @@ Public Class frmUpdateAttendants
                 txtDateOfTermination.Text = dr("dtmDateOfTermination").ToString()
             End If
             dr.Close()
-            conDatabase.Close()
+            
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 
@@ -36,14 +36,14 @@ Public Class frmUpdateAttendants
 
         Try
             Dim strUpdate As String = "UPDATE TAttendants SET strFirstName = '" & txtFirstName.Text & "', strLastName = '" & txtLastName.Text & "', strEmployeeID = '" & txtEmployeeID.Text & "', dtmDateOfHire = '" & txtDateOfHire.Text & "', dtmDateOfTermination = '" & txtDateOfTermination.Text & "' WHERE intAttendantID = " & intAttendantID
-            conDatabase.Open()
-            Dim cmd As New SQLiteCommand(strUpdate, conDatabase)
+            
+            Dim cmd As New SQLiteCommand(strUpdate, conn)
             cmd.ExecuteNonQuery()
-            conDatabase.Close()
+            
             MessageBox.Show("Attendant updated!")
         Catch ex As Exception
             MessageBox.Show(ex.Message)
-            If conDatabase.State = ConnectionState.Open Then conDatabase.Close()
+            
         End Try
     End Sub
 

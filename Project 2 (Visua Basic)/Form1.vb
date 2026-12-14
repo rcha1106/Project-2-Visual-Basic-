@@ -27,4 +27,12 @@
         Dim frmAdmin As New frmAdminMenu
         frmAdmin.ShowDialog()
     End Sub
+
+    Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        OpenDatabaseConnection()
+    End Sub
+
+    Private Sub Form1_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
+        CloseDatabaseConnection()
+    End Sub
 End Class

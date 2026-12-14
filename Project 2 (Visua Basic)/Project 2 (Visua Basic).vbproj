@@ -107,6 +107,18 @@
     <Compile Include="Form1.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmAddAttendant.Designer.vb">
+      <DependentUpon>frmAddAttendant.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddAttendant.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddAttendantToFlight.Designer.vb">
+      <DependentUpon>frmAddAttendantToFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddAttendantToFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmAddCustomer.Designer.vb">
       <DependentUpon>frmAddCustomer.vb</DependentUpon>
     </Compile>
@@ -117,6 +129,24 @@
       <DependentUpon>frmAddCustomerFlight.vb</DependentUpon>
     </Compile>
     <Compile Include="frmAddCustomerFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddPilot.Designer.vb">
+      <DependentUpon>frmAddPilot.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddPilot.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddPilotToFlight.Designer.vb">
+      <DependentUpon>frmAddPilotToFlight.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddPilotToFlight.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminMenu.Designer.vb">
+      <DependentUpon>frmAdminMenu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminMenu.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmAttendantMenu.Designer.vb">
@@ -141,6 +171,18 @@
       <DependentUpon>frmCustomerSelect.vb</DependentUpon>
     </Compile>
     <Compile Include="frmCustomerSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManageAttendants.Designer.vb">
+      <DependentUpon>frmManageAttendants.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmManageAttendants.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmManagePilots.Designer.vb">
+      <DependentUpon>frmManagePilots.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmManagePilots.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmPilotMenu.Designer.vb">
@@ -197,6 +239,7 @@
     <Compile Include="frmUpdatePilots.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="modDatabaseUtilities.vb" />
     <Compile Include="My Project\AssemblyInfo.vb" />
     <Compile Include="My Project\Application.Designer.vb">
       <AutoGen>True</AutoGen>
@@ -222,6 +265,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmAddCustomerFlight.resx">
       <DependentUpon>frmAddCustomerFlight.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminMenu.resx">
+      <DependentUpon>frmAdminMenu.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmAttendantMenu.resx">
       <DependentUpon>frmAttendantMenu.vb</DependentUpon>

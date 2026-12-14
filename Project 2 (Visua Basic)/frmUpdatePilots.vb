@@ -1,7 +1,7 @@
 ﻿Imports System.Data.SQLite
 
 Public Class frmUpdatePilots
-    Dim conDatabase As New SQLiteConnection("Data Source=flyme2themoon.db;Version=3;")
+    
     Dim intPilotID As Integer
 
     Public Sub New(ByVal intReceivedValue As Integer)

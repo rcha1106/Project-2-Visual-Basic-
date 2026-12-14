@@ -1,7 +1,7 @@
 ﻿Imports System.Data.SQLite
 
 Public Class frmPilotSelect
-    Dim conDatabase As New SQLiteConnection("Data Source=flyme2themoon.db;Version=3;")
+    
 
     Private Sub frmPilotSelect_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try

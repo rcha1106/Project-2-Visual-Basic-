@@ -2,7 +2,6 @@
 Partial Class frmUpdateCustomer
     Inherits System.Windows.Forms.Form
 
-    'Form overrides dispose to clean up the component list.
     <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
@@ -14,239 +13,268 @@ Partial Class frmUpdateCustomer
         End Try
     End Sub
 
-    'Required by the Windows Form Designer
     Private components As System.ComponentModel.IContainer
 
-    'NOTE: The following procedure is required by the Windows Form Designer
-    'It can be modified using the Windows Form Designer.  
-    'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.cboState = New System.Windows.Forms.ComboBox()
-        Me.txtEmail = New System.Windows.Forms.TextBox()
-        Me.txtPhoneNumber = New System.Windows.Forms.TextBox()
-        Me.txtZip = New System.Windows.Forms.TextBox()
-        Me.txtCity = New System.Windows.Forms.TextBox()
-        Me.txtAddress = New System.Windows.Forms.TextBox()
-        Me.txtLastName = New System.Windows.Forms.TextBox()
+        Me.lblFirstName = New System.Windows.Forms.Label()
+        Me.lblLastName = New System.Windows.Forms.Label()
+        Me.lblAddress = New System.Windows.Forms.Label()
+        Me.lblCity = New System.Windows.Forms.Label()
+        Me.lblState = New System.Windows.Forms.Label()
+        Me.lblZip = New System.Windows.Forms.Label()
+        Me.lblPhone = New System.Windows.Forms.Label()
+        Me.lblEmail = New System.Windows.Forms.Label()
+        Me.lblLoginID = New System.Windows.Forms.Label()
+        Me.lblPassword = New System.Windows.Forms.Label()
         Me.txtFirstName = New System.Windows.Forms.TextBox()
-        Me.btnExit = New System.Windows.Forms.Button()
+        Me.txtLastName = New System.Windows.Forms.TextBox()
+        Me.txtAddress = New System.Windows.Forms.TextBox()
+        Me.txtCity = New System.Windows.Forms.TextBox()
+        Me.cboState = New System.Windows.Forms.ComboBox()
+        Me.txtZip = New System.Windows.Forms.TextBox()
+        Me.txtPhoneNumber = New System.Windows.Forms.TextBox()
+        Me.txtEmail = New System.Windows.Forms.TextBox()
+        Me.txtLoginID = New System.Windows.Forms.TextBox()
+        Me.txtPassword = New System.Windows.Forms.TextBox()
         Me.btnSubmit = New System.Windows.Forms.Button()
-        Me.Label9 = New System.Windows.Forms.Label()
-        Me.Label8 = New System.Windows.Forms.Label()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.Label6 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label1 = New System.Windows.Forms.Label()
+        Me.btnExit = New System.Windows.Forms.Button()
         Me.SuspendLayout()
+        '
+        'lblFirstName
+        '
+        Me.lblFirstName.AutoSize = True
+        Me.lblFirstName.Location = New System.Drawing.Point(30, 25)
+        Me.lblFirstName.Name = "lblFirstName"
+        Me.lblFirstName.Size = New System.Drawing.Size(66, 15)
+        Me.lblFirstName.TabIndex = 0
+        Me.lblFirstName.Text = "First Name:"
+        '
+        'txtFirstName
+        '
+        Me.txtFirstName.Location = New System.Drawing.Point(135, 22)
+        Me.txtFirstName.Name = "txtFirstName"
+        Me.txtFirstName.Size = New System.Drawing.Size(185, 23)
+        Me.txtFirstName.TabIndex = 1
+        '
+        'lblLastName
+        '
+        Me.lblLastName.AutoSize = True
+        Me.lblLastName.Location = New System.Drawing.Point(30, 60)
+        Me.lblLastName.Name = "lblLastName"
+        Me.lblLastName.Size = New System.Drawing.Size(65, 15)
+        Me.lblLastName.TabIndex = 2
+        Me.lblLastName.Text = "Last Name:"
+        '
+        'txtLastName
+        '
+        Me.txtLastName.Location = New System.Drawing.Point(135, 57)
+        Me.txtLastName.Name = "txtLastName"
+        Me.txtLastName.Size = New System.Drawing.Size(185, 23)
+        Me.txtLastName.TabIndex = 3
+        '
+        'lblAddress
+        '
+        Me.lblAddress.AutoSize = True
+        Me.lblAddress.Location = New System.Drawing.Point(30, 95)
+        Me.lblAddress.Name = "lblAddress"
+        Me.lblAddress.Size = New System.Drawing.Size(52, 15)
+        Me.lblAddress.TabIndex = 4
+        Me.lblAddress.Text = "Address:"
+        '
+        'txtAddress
+        '
+        Me.txtAddress.Location = New System.Drawing.Point(135, 92)
+        Me.txtAddress.Name = "txtAddress"
+        Me.txtAddress.Size = New System.Drawing.Size(185, 23)
+        Me.txtAddress.TabIndex = 5
+        '
+        'lblCity
+        '
+        Me.lblCity.AutoSize = True
+        Me.lblCity.Location = New System.Drawing.Point(30, 130)
+        Me.lblCity.Name = "lblCity"
+        Me.lblCity.Size = New System.Drawing.Size(31, 15)
+        Me.lblCity.TabIndex = 6
+        Me.lblCity.Text = "City:"
+        '
+        'txtCity
+        '
+        Me.txtCity.Location = New System.Drawing.Point(135, 127)
+        Me.txtCity.Name = "txtCity"
+        Me.txtCity.Size = New System.Drawing.Size(185, 23)
+        Me.txtCity.TabIndex = 7
+        '
+        'lblState
+        '
+        Me.lblState.AutoSize = True
+        Me.lblState.Location = New System.Drawing.Point(30, 165)
+        Me.lblState.Name = "lblState"
+        Me.lblState.Size = New System.Drawing.Size(36, 15)
+        Me.lblState.TabIndex = 8
+        Me.lblState.Text = "State:"
         '
         'cboState
         '
         Me.cboState.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.cboState.FormattingEnabled = True
-        Me.cboState.Location = New System.Drawing.Point(235, 201)
+        Me.cboState.Location = New System.Drawing.Point(135, 162)
         Me.cboState.Name = "cboState"
-        Me.cboState.Size = New System.Drawing.Size(152, 24)
-        Me.cboState.TabIndex = 37
+        Me.cboState.Size = New System.Drawing.Size(185, 23)
+        Me.cboState.TabIndex = 9
         '
-        'txtEmail
+        'lblZip
         '
-        Me.txtEmail.Location = New System.Drawing.Point(235, 318)
-        Me.txtEmail.Name = "txtEmail"
-        Me.txtEmail.Size = New System.Drawing.Size(261, 22)
-        Me.txtEmail.TabIndex = 36
-        '
-        'txtPhoneNumber
-        '
-        Me.txtPhoneNumber.Location = New System.Drawing.Point(291, 277)
-        Me.txtPhoneNumber.Name = "txtPhoneNumber"
-        Me.txtPhoneNumber.Size = New System.Drawing.Size(189, 22)
-        Me.txtPhoneNumber.TabIndex = 35
+        Me.lblZip.AutoSize = True
+        Me.lblZip.Location = New System.Drawing.Point(30, 200)
+        Me.lblZip.Name = "lblZip"
+        Me.lblZip.Size = New System.Drawing.Size(58, 15)
+        Me.lblZip.TabIndex = 10
+        Me.lblZip.Text = "Zip Code:"
         '
         'txtZip
         '
-        Me.txtZip.Location = New System.Drawing.Point(223, 241)
+        Me.txtZip.Location = New System.Drawing.Point(135, 197)
         Me.txtZip.Name = "txtZip"
-        Me.txtZip.Size = New System.Drawing.Size(100, 22)
-        Me.txtZip.TabIndex = 34
+        Me.txtZip.Size = New System.Drawing.Size(185, 23)
+        Me.txtZip.TabIndex = 11
         '
-        'txtCity
+        'lblPhone
         '
-        Me.txtCity.Location = New System.Drawing.Point(223, 162)
-        Me.txtCity.Name = "txtCity"
-        Me.txtCity.Size = New System.Drawing.Size(164, 22)
-        Me.txtCity.TabIndex = 33
+        Me.lblPhone.AutoSize = True
+        Me.lblPhone.Location = New System.Drawing.Point(30, 235)
+        Me.lblPhone.Name = "lblPhone"
+        Me.lblPhone.Size = New System.Drawing.Size(90, 15)
+        Me.lblPhone.TabIndex = 12
+        Me.lblPhone.Text = "Phone Number:"
         '
-        'txtAddress
+        'txtPhoneNumber
         '
-        Me.txtAddress.Location = New System.Drawing.Point(256, 125)
-        Me.txtAddress.Name = "txtAddress"
-        Me.txtAddress.Size = New System.Drawing.Size(356, 22)
-        Me.txtAddress.TabIndex = 32
+        Me.txtPhoneNumber.Location = New System.Drawing.Point(135, 232)
+        Me.txtPhoneNumber.Name = "txtPhoneNumber"
+        Me.txtPhoneNumber.Size = New System.Drawing.Size(185, 23)
+        Me.txtPhoneNumber.TabIndex = 13
         '
-        'txtLastName
+        'lblEmail
         '
-        Me.txtLastName.Location = New System.Drawing.Point(270, 85)
-        Me.txtLastName.Name = "txtLastName"
-        Me.txtLastName.Size = New System.Drawing.Size(140, 22)
-        Me.txtLastName.TabIndex = 31
+        Me.lblEmail.AutoSize = True
+        Me.lblEmail.Location = New System.Drawing.Point(30, 270)
+        Me.lblEmail.Name = "lblEmail"
+        Me.lblEmail.Size = New System.Drawing.Size(39, 15)
+        Me.lblEmail.TabIndex = 14
+        Me.lblEmail.Text = "Email:"
         '
-        'txtFirstName
+        'txtEmail
         '
-        Me.txtFirstName.Location = New System.Drawing.Point(270, 48)
-        Me.txtFirstName.Name = "txtFirstName"
-        Me.txtFirstName.Size = New System.Drawing.Size(140, 22)
-        Me.txtFirstName.TabIndex = 30
+        Me.txtEmail.Location = New System.Drawing.Point(135, 267)
+        Me.txtEmail.Name = "txtEmail"
+        Me.txtEmail.Size = New System.Drawing.Size(185, 23)
+        Me.txtEmail.TabIndex = 15
         '
-        'btnExit
+        'lblLoginID
         '
-        Me.btnExit.Location = New System.Drawing.Point(384, 380)
-        Me.btnExit.Name = "btnExit"
-        Me.btnExit.Size = New System.Drawing.Size(75, 23)
-        Me.btnExit.TabIndex = 29
-        Me.btnExit.Text = "Exit"
-        Me.btnExit.UseVisualStyleBackColor = True
+        Me.lblLoginID.AutoSize = True
+        Me.lblLoginID.Location = New System.Drawing.Point(30, 305)
+        Me.lblLoginID.Name = "lblLoginID"
+        Me.lblLoginID.Size = New System.Drawing.Size(50, 15)
+        Me.lblLoginID.TabIndex = 16
+        Me.lblLoginID.Text = "Login ID:"
+        '
+        'txtLoginID
+        '
+        Me.txtLoginID.Location = New System.Drawing.Point(135, 302)
+        Me.txtLoginID.Name = "txtLoginID"
+        Me.txtLoginID.Size = New System.Drawing.Size(185, 23)
+        Me.txtLoginID.TabIndex = 17
+        '
+        'lblPassword
+        '
+        Me.lblPassword.AutoSize = True
+        Me.lblPassword.Location = New System.Drawing.Point(30, 340)
+        Me.lblPassword.Name = "lblPassword"
+        Me.lblPassword.Size = New System.Drawing.Size(60, 15)
+        Me.lblPassword.TabIndex = 18
+        Me.lblPassword.Text = "Password:"
+        '
+        'txtPassword
+        '
+        Me.txtPassword.Location = New System.Drawing.Point(135, 337)
+        Me.txtPassword.Name = "txtPassword"
+        Me.txtPassword.Size = New System.Drawing.Size(185, 23)
+        Me.txtPassword.TabIndex = 19
         '
         'btnSubmit
         '
-        Me.btnSubmit.Location = New System.Drawing.Point(270, 380)
+        Me.btnSubmit.Location = New System.Drawing.Point(55, 385)
         Me.btnSubmit.Name = "btnSubmit"
-        Me.btnSubmit.Size = New System.Drawing.Size(75, 23)
-        Me.btnSubmit.TabIndex = 28
+        Me.btnSubmit.Size = New System.Drawing.Size(105, 32)
+        Me.btnSubmit.TabIndex = 20
         Me.btnSubmit.Text = "Submit"
         Me.btnSubmit.UseVisualStyleBackColor = True
         '
-        'Label9
+        'btnExit
         '
-        Me.Label9.AutoSize = True
-        Me.Label9.Location = New System.Drawing.Point(189, 321)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(44, 16)
-        Me.Label9.TabIndex = 27
-        Me.Label9.Text = "Email:"
-        '
-        'Label8
-        '
-        Me.Label8.AutoSize = True
-        Me.Label8.Location = New System.Drawing.Point(189, 280)
-        Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(100, 16)
-        Me.Label8.TabIndex = 26
-        Me.Label8.Text = "Phone Number:"
-        '
-        'Label7
-        '
-        Me.Label7.AutoSize = True
-        Me.Label7.Location = New System.Drawing.Point(189, 241)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(29, 16)
-        Me.Label7.TabIndex = 25
-        Me.Label7.Text = "Zip:"
-        '
-        'Label6
-        '
-        Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(189, 205)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(41, 16)
-        Me.Label6.TabIndex = 24
-        Me.Label6.Text = "State:"
-        '
-        'Label5
-        '
-        Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(189, 165)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(32, 16)
-        Me.Label5.TabIndex = 23
-        Me.Label5.Text = "City:"
-        '
-        'Label4
-        '
-        Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(189, 165)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(0, 16)
-        Me.Label4.TabIndex = 22
-        '
-        'Label3
-        '
-        Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(189, 128)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(61, 16)
-        Me.Label3.TabIndex = 21
-        Me.Label3.Text = "Address:"
-        '
-        'Label2
-        '
-        Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(189, 88)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(75, 16)
-        Me.Label2.TabIndex = 20
-        Me.Label2.Text = "Last Name:"
-        '
-        'Label1
-        '
-        Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(189, 51)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(75, 16)
-        Me.Label1.TabIndex = 19
-        Me.Label1.Text = "First Name:"
+        Me.btnExit.Location = New System.Drawing.Point(185, 385)
+        Me.btnExit.Name = "btnExit"
+        Me.btnExit.Size = New System.Drawing.Size(105, 32)
+        Me.btnExit.TabIndex = 21
+        Me.btnExit.Text = "Exit"
+        Me.btnExit.UseVisualStyleBackColor = True
         '
         'frmUpdateCustomer
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 15.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(800, 450)
-        Me.Controls.Add(Me.cboState)
-        Me.Controls.Add(Me.txtEmail)
-        Me.Controls.Add(Me.txtPhoneNumber)
-        Me.Controls.Add(Me.txtZip)
-        Me.Controls.Add(Me.txtCity)
-        Me.Controls.Add(Me.txtAddress)
-        Me.Controls.Add(Me.txtLastName)
-        Me.Controls.Add(Me.txtFirstName)
+        Me.ClientSize = New System.Drawing.Size(355, 440)
         Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.btnSubmit)
-        Me.Controls.Add(Me.Label9)
-        Me.Controls.Add(Me.Label8)
-        Me.Controls.Add(Me.Label7)
-        Me.Controls.Add(Me.Label6)
-        Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Label4)
-        Me.Controls.Add(Me.Label3)
-        Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.txtPassword)
+        Me.Controls.Add(Me.lblPassword)
+        Me.Controls.Add(Me.txtLoginID)
+        Me.Controls.Add(Me.lblLoginID)
+        Me.Controls.Add(Me.txtEmail)
+        Me.Controls.Add(Me.lblEmail)
+        Me.Controls.Add(Me.txtPhoneNumber)
+        Me.Controls.Add(Me.lblPhone)
+        Me.Controls.Add(Me.txtZip)
+        Me.Controls.Add(Me.lblZip)
+        Me.Controls.Add(Me.cboState)
+        Me.Controls.Add(Me.lblState)
+        Me.Controls.Add(Me.txtCity)
+        Me.Controls.Add(Me.lblCity)
+        Me.Controls.Add(Me.txtAddress)
+        Me.Controls.Add(Me.lblAddress)
+        Me.Controls.Add(Me.txtLastName)
+        Me.Controls.Add(Me.lblLastName)
+        Me.Controls.Add(Me.txtFirstName)
+        Me.Controls.Add(Me.lblFirstName)
         Me.Name = "frmUpdateCustomer"
-        Me.Text = "frmUpdateCustomer"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
+        Me.Text = "Update Passenger Profile"
         Me.ResumeLayout(False)
         Me.PerformLayout()
-
     End Sub
 
-    Friend WithEvents cboState As ComboBox
-    Friend WithEvents txtEmail As TextBox
-    Friend WithEvents txtPhoneNumber As TextBox
-    Friend WithEvents txtZip As TextBox
-    Friend WithEvents txtCity As TextBox
-    Friend WithEvents txtAddress As TextBox
-    Friend WithEvents txtLastName As TextBox
+    Friend WithEvents lblFirstName As Label
+    Friend WithEvents lblLastName As Label
+    Friend WithEvents lblAddress As Label
+    Friend WithEvents lblCity As Label
+    Friend WithEvents lblState As Label
+    Friend WithEvents lblZip As Label
+    Friend WithEvents lblPhone As Label
+    Friend WithEvents lblEmail As Label
+    Friend WithEvents lblLoginID As Label
+    Friend WithEvents lblPassword As Label
     Friend WithEvents txtFirstName As TextBox
-    Friend WithEvents btnExit As Button
+    Friend WithEvents txtLastName As TextBox
+    Friend WithEvents txtAddress As TextBox
+    Friend WithEvents txtCity As TextBox
+    Friend WithEvents cboState As ComboBox
+    Friend WithEvents txtZip As TextBox
+    Friend WithEvents txtPhoneNumber As TextBox
+    Friend WithEvents txtEmail As TextBox
+    Friend WithEvents txtLoginID As TextBox
+    Friend WithEvents txtPassword As TextBox
     Friend WithEvents btnSubmit As Button
-    Friend WithEvents Label9 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label1 As Label
+    Friend WithEvents btnExit As Button
 End Class

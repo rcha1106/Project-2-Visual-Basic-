@@ -155,22 +155,16 @@
     <Compile Include="frmAttendantMenu.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmAttendantSelect.Designer.vb">
-      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
-    </Compile>
-    <Compile Include="frmAttendantSelect.vb">
-      <SubType>Form</SubType>
-    </Compile>
     <Compile Include="frmCustomerMenu.Designer.vb">
       <DependentUpon>frmCustomerMenu.vb</DependentUpon>
     </Compile>
     <Compile Include="frmCustomerMenu.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmCustomerSelect.Designer.vb">
-      <DependentUpon>frmCustomerSelect.vb</DependentUpon>
+    <Compile Include="frmEmployeeLogin.Designer.vb">
+      <DependentUpon>frmEmployeeLogin.vb</DependentUpon>
     </Compile>
-    <Compile Include="frmCustomerSelect.vb">
+    <Compile Include="frmEmployeeLogin.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmManageAttendants.Designer.vb">
@@ -185,16 +179,16 @@
     <Compile Include="frmManagePilots.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="frmPassengerLogin.Designer.vb">
+      <DependentUpon>frmPassengerLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmPassengerLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="frmPilotMenu.Designer.vb">
       <DependentUpon>frmPilotMenu.vb</DependentUpon>
     </Compile>
     <Compile Include="frmPilotMenu.vb">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="frmPilotSelect.Designer.vb">
-      <DependentUpon>frmPilotSelect.vb</DependentUpon>
-    </Compile>
-    <Compile Include="frmPilotSelect.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmShowAttendantFlights.Designer.vb">
@@ -272,20 +266,14 @@
     <EmbeddedResource Include="frmAttendantMenu.resx">
       <DependentUpon>frmAttendantMenu.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmAttendantSelect.resx">
-      <DependentUpon>frmAttendantSelect.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="frmCustomerMenu.resx">
       <DependentUpon>frmCustomerMenu.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmCustomerSelect.resx">
-      <DependentUpon>frmCustomerSelect.vb</DependentUpon>
+    <EmbeddedResource Include="frmEmployeeLogin.resx">
+      <DependentUpon>frmEmployeeLogin.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmPilotMenu.resx">
       <DependentUpon>frmPilotMenu.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="frmPilotSelect.resx">
-      <DependentUpon>frmPilotSelect.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmShowAttendantFlights.resx">
       <DependentUpon>frmShowAttendantFlights.vb</DependentUpon>

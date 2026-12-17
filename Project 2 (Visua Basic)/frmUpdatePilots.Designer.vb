@@ -1,9 +1,8 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmUpdatePilots
     Inherits System.Windows.Forms.Form
 
-    'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -14,206 +13,246 @@ Partial Class frmUpdatePilots
         End Try
     End Sub
 
-    'Required by the Windows Form Designer
     Private components As System.ComponentModel.IContainer
 
-    'NOTE: The following procedure is required by the Windows Form Designer
-    'It can be modified using the Windows Form Designer.  
-    'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.Label6 = New System.Windows.Forms.Label()
+        Me.lblFirstName = New System.Windows.Forms.Label()
+        Me.lblLastName = New System.Windows.Forms.Label()
+        Me.lblEmployeeID = New System.Windows.Forms.Label()
+        Me.lblHireDate = New System.Windows.Forms.Label()
+        Me.lblTermDate = New System.Windows.Forms.Label()
+        Me.lblLicenseDate = New System.Windows.Forms.Label()
+        Me.lblPilotRole = New System.Windows.Forms.Label()
+        Me.lblLoginID = New System.Windows.Forms.Label()
+        Me.lblPassword = New System.Windows.Forms.Label()
         Me.txtFirstName = New System.Windows.Forms.TextBox()
         Me.txtLastName = New System.Windows.Forms.TextBox()
         Me.txtEmployeeID = New System.Windows.Forms.TextBox()
         Me.txtDateOfHire = New System.Windows.Forms.TextBox()
         Me.txtDateOfTermination = New System.Windows.Forms.TextBox()
         Me.txtDateOfLicense = New System.Windows.Forms.TextBox()
-        Me.Label7 = New System.Windows.Forms.Label()
         Me.cboPilotRole = New System.Windows.Forms.ComboBox()
+        Me.txtLoginID = New System.Windows.Forms.TextBox()
+        Me.txtPassword = New System.Windows.Forms.TextBox()
         Me.btnSubmit = New System.Windows.Forms.Button()
         Me.btnExit = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
-        'Label1
+        'lblFirstName
         '
-        Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(82, 53)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(72, 16)
-        Me.Label1.TabIndex = 0
-        Me.Label1.Text = "First Name"
-        '
-        'Label2
-        '
-        Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(82, 99)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(72, 16)
-        Me.Label2.TabIndex = 1
-        Me.Label2.Text = "Last Name"
-        '
-        'Label3
-        '
-        Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(82, 146)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(85, 16)
-        Me.Label3.TabIndex = 2
-        Me.Label3.Text = "Employee ID"
-        '
-        'Label4
-        '
-        Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(82, 187)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(78, 16)
-        Me.Label4.TabIndex = 3
-        Me.Label4.Text = "Date of Hire"
-        '
-        'Label5
-        '
-        Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(82, 229)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(124, 16)
-        Me.Label5.TabIndex = 4
-        Me.Label5.Text = "Date of Termination"
-        '
-        'Label6
-        '
-        Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(82, 270)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(100, 16)
-        Me.Label6.TabIndex = 5
-        Me.Label6.Text = "Date of License"
+        Me.lblFirstName.AutoSize = True
+        Me.lblFirstName.Location = New System.Drawing.Point(30, 25)
+        Me.lblFirstName.Name = "lblFirstName"
+        Me.lblFirstName.Size = New System.Drawing.Size(66, 15)
+        Me.lblFirstName.TabIndex = 0
+        Me.lblFirstName.Text = "First Name:"
         '
         'txtFirstName
         '
-        Me.txtFirstName.Location = New System.Drawing.Point(160, 50)
+        Me.txtFirstName.Location = New System.Drawing.Point(160, 22)
         Me.txtFirstName.Name = "txtFirstName"
-        Me.txtFirstName.Size = New System.Drawing.Size(100, 22)
-        Me.txtFirstName.TabIndex = 6
+        Me.txtFirstName.Size = New System.Drawing.Size(185, 23)
+        Me.txtFirstName.TabIndex = 1
+        '
+        'lblLastName
+        '
+        Me.lblLastName.AutoSize = True
+        Me.lblLastName.Location = New System.Drawing.Point(30, 60)
+        Me.lblLastName.Name = "lblLastName"
+        Me.lblLastName.Size = New System.Drawing.Size(65, 15)
+        Me.lblLastName.TabIndex = 2
+        Me.lblLastName.Text = "Last Name:"
         '
         'txtLastName
         '
-        Me.txtLastName.Location = New System.Drawing.Point(160, 96)
+        Me.txtLastName.Location = New System.Drawing.Point(160, 57)
         Me.txtLastName.Name = "txtLastName"
-        Me.txtLastName.Size = New System.Drawing.Size(100, 22)
-        Me.txtLastName.TabIndex = 7
+        Me.txtLastName.Size = New System.Drawing.Size(185, 23)
+        Me.txtLastName.TabIndex = 3
+        '
+        'lblEmployeeID
+        '
+        Me.lblEmployeeID.AutoSize = True
+        Me.lblEmployeeID.Location = New System.Drawing.Point(30, 95)
+        Me.lblEmployeeID.Name = "lblEmployeeID"
+        Me.lblEmployeeID.Size = New System.Drawing.Size(76, 15)
+        Me.lblEmployeeID.TabIndex = 4
+        Me.lblEmployeeID.Text = "Employee ID:"
         '
         'txtEmployeeID
         '
-        Me.txtEmployeeID.Location = New System.Drawing.Point(166, 143)
+        Me.txtEmployeeID.Location = New System.Drawing.Point(160, 92)
         Me.txtEmployeeID.Name = "txtEmployeeID"
-        Me.txtEmployeeID.Size = New System.Drawing.Size(100, 22)
-        Me.txtEmployeeID.TabIndex = 8
+        Me.txtEmployeeID.Size = New System.Drawing.Size(185, 23)
+        Me.txtEmployeeID.TabIndex = 5
+        '
+        'lblHireDate
+        '
+        Me.lblHireDate.AutoSize = True
+        Me.lblHireDate.Location = New System.Drawing.Point(30, 130)
+        Me.lblHireDate.Name = "lblHireDate"
+        Me.lblHireDate.Size = New System.Drawing.Size(76, 15)
+        Me.lblHireDate.TabIndex = 6
+        Me.lblHireDate.Text = "Date of Hire:"
         '
         'txtDateOfHire
         '
-        Me.txtDateOfHire.Location = New System.Drawing.Point(166, 184)
+        Me.txtDateOfHire.Location = New System.Drawing.Point(160, 127)
         Me.txtDateOfHire.Name = "txtDateOfHire"
-        Me.txtDateOfHire.Size = New System.Drawing.Size(100, 22)
-        Me.txtDateOfHire.TabIndex = 9
+        Me.txtDateOfHire.Size = New System.Drawing.Size(185, 23)
+        Me.txtDateOfHire.TabIndex = 7
+        '
+        'lblTermDate
+        '
+        Me.lblTermDate.AutoSize = True
+        Me.lblTermDate.Location = New System.Drawing.Point(30, 165)
+        Me.lblTermDate.Name = "lblTermDate"
+        Me.lblTermDate.Size = New System.Drawing.Size(117, 15)
+        Me.lblTermDate.TabIndex = 8
+        Me.lblTermDate.Text = "Date of Termination:"
         '
         'txtDateOfTermination
         '
-        Me.txtDateOfTermination.Location = New System.Drawing.Point(212, 223)
+        Me.txtDateOfTermination.Location = New System.Drawing.Point(160, 162)
         Me.txtDateOfTermination.Name = "txtDateOfTermination"
-        Me.txtDateOfTermination.Size = New System.Drawing.Size(100, 22)
-        Me.txtDateOfTermination.TabIndex = 10
+        Me.txtDateOfTermination.Size = New System.Drawing.Size(185, 23)
+        Me.txtDateOfTermination.TabIndex = 9
+        '
+        'lblLicenseDate
+        '
+        Me.lblLicenseDate.AutoSize = True
+        Me.lblLicenseDate.Location = New System.Drawing.Point(30, 200)
+        Me.lblLicenseDate.Name = "lblLicenseDate"
+        Me.lblLicenseDate.Size = New System.Drawing.Size(92, 15)
+        Me.lblLicenseDate.TabIndex = 10
+        Me.lblLicenseDate.Text = "Date of License:"
         '
         'txtDateOfLicense
         '
-        Me.txtDateOfLicense.Location = New System.Drawing.Point(188, 267)
+        Me.txtDateOfLicense.Location = New System.Drawing.Point(160, 197)
         Me.txtDateOfLicense.Name = "txtDateOfLicense"
-        Me.txtDateOfLicense.Size = New System.Drawing.Size(100, 22)
+        Me.txtDateOfLicense.Size = New System.Drawing.Size(185, 23)
         Me.txtDateOfLicense.TabIndex = 11
         '
-        'Label7
+        'lblPilotRole
         '
-        Me.Label7.AutoSize = True
-        Me.Label7.Location = New System.Drawing.Point(345, 102)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(65, 16)
-        Me.Label7.TabIndex = 12
-        Me.Label7.Text = "Pilot Role"
+        Me.lblPilotRole.AutoSize = True
+        Me.lblPilotRole.Location = New System.Drawing.Point(30, 235)
+        Me.lblPilotRole.Name = "lblPilotRole"
+        Me.lblPilotRole.Size = New System.Drawing.Size(59, 15)
+        Me.lblPilotRole.TabIndex = 12
+        Me.lblPilotRole.Text = "Pilot Role:"
         '
         'cboPilotRole
         '
         Me.cboPilotRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
         Me.cboPilotRole.FormattingEnabled = True
-        Me.cboPilotRole.Location = New System.Drawing.Point(416, 99)
+        Me.cboPilotRole.Location = New System.Drawing.Point(160, 232)
         Me.cboPilotRole.Name = "cboPilotRole"
-        Me.cboPilotRole.Size = New System.Drawing.Size(223, 24)
+        Me.cboPilotRole.Size = New System.Drawing.Size(185, 23)
         Me.cboPilotRole.TabIndex = 13
+        '
+        'lblLoginID
+        '
+        Me.lblLoginID.AutoSize = True
+        Me.lblLoginID.Location = New System.Drawing.Point(30, 270)
+        Me.lblLoginID.Name = "lblLoginID"
+        Me.lblLoginID.Size = New System.Drawing.Size(50, 15)
+        Me.lblLoginID.TabIndex = 14
+        Me.lblLoginID.Text = "Login ID:"
+        '
+        'txtLoginID
+        '
+        Me.txtLoginID.Location = New System.Drawing.Point(160, 267)
+        Me.txtLoginID.Name = "txtLoginID"
+        Me.txtLoginID.Size = New System.Drawing.Size(185, 23)
+        Me.txtLoginID.TabIndex = 15
+        '
+        'lblPassword
+        '
+        Me.lblPassword.AutoSize = True
+        Me.lblPassword.Location = New System.Drawing.Point(30, 305)
+        Me.lblPassword.Name = "lblPassword"
+        Me.lblPassword.Size = New System.Drawing.Size(60, 15)
+        Me.lblPassword.TabIndex = 16
+        Me.lblPassword.Text = "Password:"
+        '
+        'txtPassword
+        '
+        Me.txtPassword.Location = New System.Drawing.Point(160, 302)
+        Me.txtPassword.Name = "txtPassword"
+        Me.txtPassword.Size = New System.Drawing.Size(185, 23)
+        Me.txtPassword.TabIndex = 17
         '
         'btnSubmit
         '
-        Me.btnSubmit.Location = New System.Drawing.Point(346, 180)
+        Me.btnSubmit.Location = New System.Drawing.Point(65, 350)
         Me.btnSubmit.Name = "btnSubmit"
-        Me.btnSubmit.Size = New System.Drawing.Size(75, 23)
-        Me.btnSubmit.TabIndex = 14
+        Me.btnSubmit.Size = New System.Drawing.Size(105, 32)
+        Me.btnSubmit.TabIndex = 18
         Me.btnSubmit.Text = "Submit"
         Me.btnSubmit.UseVisualStyleBackColor = True
         '
         'btnExit
         '
-        Me.btnExit.Location = New System.Drawing.Point(479, 180)
+        Me.btnExit.Location = New System.Drawing.Point(195, 350)
         Me.btnExit.Name = "btnExit"
-        Me.btnExit.Size = New System.Drawing.Size(75, 23)
-        Me.btnExit.TabIndex = 15
+        Me.btnExit.Size = New System.Drawing.Size(105, 32)
+        Me.btnExit.TabIndex = 19
         Me.btnExit.Text = "Exit"
         Me.btnExit.UseVisualStyleBackColor = True
         '
         'frmUpdatePilots
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 15.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.ClientSize = New System.Drawing.Size(380, 405)
         Me.Controls.Add(Me.btnExit)
         Me.Controls.Add(Me.btnSubmit)
+        Me.Controls.Add(Me.txtPassword)
+        Me.Controls.Add(Me.lblPassword)
+        Me.Controls.Add(Me.txtLoginID)
+        Me.Controls.Add(Me.lblLoginID)
         Me.Controls.Add(Me.cboPilotRole)
-        Me.Controls.Add(Me.Label7)
+        Me.Controls.Add(Me.lblPilotRole)
         Me.Controls.Add(Me.txtDateOfLicense)
+        Me.Controls.Add(Me.lblLicenseDate)
         Me.Controls.Add(Me.txtDateOfTermination)
+        Me.Controls.Add(Me.lblTermDate)
         Me.Controls.Add(Me.txtDateOfHire)
+        Me.Controls.Add(Me.lblHireDate)
         Me.Controls.Add(Me.txtEmployeeID)
+        Me.Controls.Add(Me.lblEmployeeID)
         Me.Controls.Add(Me.txtLastName)
+        Me.Controls.Add(Me.lblLastName)
         Me.Controls.Add(Me.txtFirstName)
-        Me.Controls.Add(Me.Label6)
-        Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Label4)
-        Me.Controls.Add(Me.Label3)
-        Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.Label1)
+        Me.Controls.Add(Me.lblFirstName)
         Me.Name = "frmUpdatePilots"
-        Me.Text = "frmUpdatePilots"
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
+        Me.Text = "Update Pilot Profile"
         Me.ResumeLayout(False)
         Me.PerformLayout()
-
     End Sub
 
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label6 As Label
+    Friend WithEvents lblFirstName As Label
+    Friend WithEvents lblLastName As Label
+    Friend WithEvents lblEmployeeID As Label
+    Friend WithEvents lblHireDate As Label
+    Friend WithEvents lblTermDate As Label
+    Friend WithEvents lblLicenseDate As Label
+    Friend WithEvents lblPilotRole As Label
+    Friend WithEvents lblLoginID As Label
+    Friend WithEvents lblPassword As Label
     Friend WithEvents txtFirstName As TextBox
     Friend WithEvents txtLastName As TextBox
     Friend WithEvents txtEmployeeID As TextBox
     Friend WithEvents txtDateOfHire As TextBox
     Friend WithEvents txtDateOfTermination As TextBox
     Friend WithEvents txtDateOfLicense As TextBox
-    Friend WithEvents Label7 As Label
     Friend WithEvents cboPilotRole As ComboBox
+    Friend WithEvents txtLoginID As TextBox
+    Friend WithEvents txtPassword As TextBox
     Friend WithEvents btnSubmit As Button
     Friend WithEvents btnExit As Button
 End Class
